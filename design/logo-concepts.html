@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Aran_Z logo concepts</title>
+<script type="module" src="./fonts.js"></script>
+<style>
+  *{box-sizing:border-box} body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font-sans);padding:24px}
+  h1{font-family:var(--font-serif);font-size:var(--fs-7);font-weight:600;margin:0 0 4px;letter-spacing:var(--tracking-tight)}
+  p.sub{margin:0 0 20px;color:var(--ink-2);font-size:var(--fs-3)}
+  .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+  .c{background:var(--surface);border:1px solid var(--rule);border-radius:var(--r-lg);overflow:hidden}
+  .c h2{font-size:var(--fs-4);margin:0;padding:14px 16px 2px} .c p{margin:0;padding:0 16px 12px;color:var(--ink-2);font-size:var(--fs-2);line-height:1.45}
+  .row{display:flex;align-items:center;gap:16px;padding:16px;border-top:1px solid var(--rule)}
+  .dark{background:#181917;color:#ecebe5} .light{background:#fdfcfa;color:#1c1b18}
+  .big svg{width:88px;height:88px}
+  .lockup{display:flex;align-items:center;gap:10px} .lockup svg{width:34px;height:34px}
+  .wm{font-family:var(--font-sans);font-weight:650;font-size:28px;letter-spacing:-0.02em;line-height:1}
+  .wm .us{display:inline-block;width:.55em;height:.11em;background:currentColor;vertical-align:baseline;margin:0 .04em;transform:translateY(.02em)}
+  .fav{display:flex;gap:14px;align-items:center;font-size:var(--fs-1)}
+  .tab{display:flex;align-items:center;gap:6px;padding:6px 10px;border-radius:6px 6px 0 0;font-size:13px}
+  .light .tab{background:#e6e3db} .dark .tab{background:#2a2b27}
+  .s16{width:16px;height:16px}.s32{width:32px;height:32px}
+  .lbl{font-size:var(--fs-1);color:var(--muted);padding:0 16px 8px}
+  @media (max-width:900px){.grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<h1>Aran_Z: three logo concepts</h1>
+<p class="sub">Abstract marks on the idea of a fort or rampart ("aran": fortress, protection). Original geometry, one colour, follows light and dark.</p>
+<div class="grid">
+
+<section class="c">
+  <h2>A. Battlement</h2>
+  <p>A rampart seen side-on: a solid wall crowned by three merlons with open crenels between them. In the wordmark, the wall's base continues as the underscore.</p>
+  <template id="A"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M3 7h6v6h4.5V7h5v6H23V7h6v18H3z"/></svg></template>
+  <div class="row light big" data-mark="A"></div>
+  <div class="row light lockup" data-lock="A"></div>
+  <div class="row dark lockup" data-lock="A"></div>
+  <div class="row light fav" data-fav="A"></div>
+  <div class="row dark fav" data-fav="A"></div>
+</section>
+
+<section class="c">
+  <h2>B. Bastion plan</h2>
+  <p>A star fort seen from above: straight curtain walls, four pointed bastions and an open keep at the centre. It reads as a protected core.</p>
+  <template id="B"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M2.5 2.5L11 6.5h10l8.5-4-4 8.5v10l4 8.5-8.5-4H11l-8.5 4 4-8.5V11zM12.5 12.5v7h7v-7z"/></svg></template>
+  <div class="row light big" data-mark="B"></div>
+  <div class="row light lockup" data-lock="B"></div>
+  <div class="row dark lockup" data-lock="B"></div>
+  <div class="row light fav" data-fav="B"></div>
+  <div class="row dark fav" data-fav="B"></div>
+</section>
+
+<section class="c">
+  <h2>C. Gatehouse</h2>
+  <p>Two crenellated towers joined by a wall over an open gate. It is the way in that the platform watches. Risk: this is the closest of the three to generic castle icons.</p>
+  <template id="C"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M3 6h3v3h2V6h3v23H3zM21 6h3v3h2V6h3v23h-8zM11 12h10v6H11z"/></svg></template>
+  <div class="row light big" data-mark="C"></div>
+  <div class="row light lockup" data-lock="C"></div>
+  <div class="row dark lockup" data-lock="C"></div>
+  <div class="row light fav" data-fav="C"></div>
+  <div class="row dark fav" data-fav="C"></div>
+</section>
+</div>
+<script>
+  const wm = '<span class="wm">Aran<span class="us" aria-hidden="true"></span>Z</span>';
+  for (const k of ["A","B","C"]) {
+    const svg = document.getElementById(k).innerHTML;
+    document.querySelectorAll(`[data-mark="${k}"]`).forEach(e => e.innerHTML = svg + '<span class="lbl">Mark alone, no underscore: favicon and small sizes</span>');
+    document.querySelectorAll(`[data-lock="${k}"]`).forEach(e => e.innerHTML = svg + wm);
+    document.querySelectorAll(`[data-fav="${k}"]`).forEach(e => e.innerHTML =
+      `<span class="tab">${svg.replace('<svg','<svg class="s16"')} Aran_Z</span>${svg.replace('<svg','<svg class="s16"')}<span>16px</span>${svg.replace('<svg','<svg class="s32"')}<span>32px</span>`);
+  }
+</script>
+</body>
+</html>

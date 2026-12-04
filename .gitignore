@@ -1,0 +1,13 @@
+node_modules/
+dist/
+.env
+.env.*
+.claude/
+tools/
+qa/
+*.log
+.DS_Store
+
+# Local only
+CLAUDE.md
+.impeccable/

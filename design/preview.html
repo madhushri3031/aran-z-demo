@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Aran_Z style preview</title>
+<script type="module" src="./fonts.js"></script>
+<style>
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font-sans);font-size:var(--fs-2);line-height:var(--lh-base);font-variant-numeric:tabular-nums}
+  ::selection{background:var(--selection)}
+  .wrap{padding:var(--s-6);display:grid;grid-template-columns:1.1fr 1fr 1fr;gap:var(--grid-gap)}
+  .p{background:var(--surface);border:1px solid var(--rule);border-radius:var(--r-md);padding:var(--panel-pad)}
+  .p h3{margin:0 0 var(--s-3);font-size:var(--fs-1);font-weight:600;color:var(--ink-2)}
+  header{grid-column:1/-1;display:flex;align-items:baseline;justify-content:space-between;gap:16px;border-bottom:1px solid var(--rule-strong);padding-bottom:var(--s-3)}
+  h1{font-family:var(--font-serif);font-size:var(--fs-7);font-weight:600;letter-spacing:var(--tracking-tight);margin:0;line-height:var(--lh-tight)}
+  .badge-demo{display:inline-flex;align-items:center;gap:6px;border:1px dashed var(--rule-strong);border-radius:var(--r-sm);padding:2px 8px;font-size:var(--fs-1);color:var(--ink-2)}
+  .scale div{display:flex;align-items:baseline;gap:12px;border-bottom:1px solid var(--rule);padding:3px 0}
+  .scale span:first-child{width:56px;color:var(--muted);font-size:var(--fs-1)}
+  .sw{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}
+  .sw div{border:1px solid var(--rule);border-radius:var(--r-sm);overflow:hidden;font-size:var(--fs-1)}
+  .sw i{display:block;height:28px} .sw b{display:block;font-weight:500;padding:2px 6px} .sw code{display:block;padding:0 6px 4px;color:var(--muted);font-family:var(--font-mono);font-size:12px}
+  .chips{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}
+  .sev{display:inline-flex;align-items:center;gap:6px;height:24px;padding:0 8px 0 6px;border-radius:var(--r-sm);font-size:var(--fs-1);font-weight:600;color:var(--ink)}
+  .sev svg{width:12px;height:12px}
+  .sev.c{background:var(--sev-critical-soft)} .sev.c svg{color:var(--sev-critical)}
+  .sev.h{background:var(--sev-high-soft)} .sev.h svg{color:var(--sev-high)}
+  .sev.m{background:var(--sev-medium-soft)} .sev.m svg{color:var(--sev-medium)}
+  .sev.l{background:var(--sev-low-soft)} .sev.l svg{color:var(--sev-low)}
+  .sev.i{background:var(--sev-info-soft)} .sev.i svg{color:var(--sev-info)}
+  .kpi{display:grid;grid-template-columns:1fr 1fr;gap:var(--grid-gap)}
+  .kpi .p{padding:var(--s-3) var(--s-4)}
+  .kpi .t{font-size:var(--fs-1);color:var(--ink-2);font-weight:500}
+  .kpi .v{font-size:var(--fs-8);font-weight:600;letter-spacing:var(--tracking-tight);line-height:1.1}
+  .kpi .d{font-size:var(--fs-1);color:var(--muted)} .kpi .d b{color:var(--good);font-weight:600}
+  table{width:100%;border-collapse:collapse;font-size:var(--fs-2)}
+  th{font-size:var(--fs-1);font-weight:600;color:var(--ink-2);text-align:left;background:var(--surface-2);height:32px;padding:0 8px;border-bottom:1px solid var(--rule-strong)}
+  td{height:var(--row-h);padding:0 8px;border-bottom:1px solid var(--rule)} tr:hover td{background:var(--surface-3)}
+  .mono{font-family:var(--font-mono);font-size:13px}
+  .path{color:var(--path);font-weight:600;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:3px}
+  .btns{display:flex;gap:8px;flex-wrap:wrap}
+  button{font:inherit;font-weight:600;height:var(--control-h);padding:0 14px;border-radius:var(--r-sm);cursor:pointer;transition:transform var(--m-fast) var(--ease),background var(--m-fast) var(--ease)}
+  .b1{background:var(--ink);color:var(--on-ink);border:1px solid var(--ink)} .b1:hover{transform:translateY(-1px)}
+  .b2{background:transparent;color:var(--ink);border:1px solid var(--rule-strong)} .b2:hover{background:var(--surface-3)}
+  .focus{outline:2px solid var(--ink);outline-offset:2px}
+  .wall{display:flex;align-items:flex-end;gap:2px;height:72px;margin-top:4px}
+  .wall .bastion{display:flex;gap:2px;align-items:flex-end;padding-right:6px;margin-right:4px;border-right:1px solid var(--rule-strong)}
+  .wall .bastion:last-child{border:0}
+  .wall i{display:block;width:12px;border-radius:2px 2px 0 0}
+  .legend{display:flex;gap:12px;flex-wrap:wrap;font-size:var(--fs-1);color:var(--ink-2);margin-top:8px} .legend i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:4px;vertical-align:-1px}
+  .src{font-size:var(--fs-1);color:var(--muted);margin-top:8px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header><h1>Aran_Z style preview</h1><span class="badge-demo">Demo data - fictional</span></header>
+
+  <section class="p">
+    <h3>Type: Source Sans 3 (UI, data) · Source Serif 4 (page titles only) · Source Code Pro (IDs)</h3>
+    <div class="scale">
+      <div><span>44 / 9</span><span style="font-size:var(--fs-9);font-weight:600;letter-spacing:var(--tracking-tight)">72</span><span style="color:var(--muted)">risk score</span></div>
+      <div><span>30 / 7</span><span style="font-family:var(--font-serif);font-size:var(--fs-7);font-weight:600">Command Center</span></div>
+      <div><span>21 / 5</span><span style="font-size:var(--fs-5);font-weight:600">Top risks</span></div>
+      <div><span>18 / 4</span><span style="font-size:var(--fs-4);font-weight:600">Failures by namespace</span></div>
+      <div><span>16 / 3</span><span style="font-size:var(--fs-3)">Body text and captions read here.</span></div>
+      <div><span>14 / 2</span><span>Table cells, controls, dense UI</span></div>
+      <div><span>13 / 1</span><span style="font-size:var(--fs-1);color:var(--muted)">Labels, meta, axis ticks</span></div>
+      <div><span>mono</span><span class="mono">arn:aws:iam::123456789012:role/svc-deploy</span></div>
+    </div>
+  </section>
+
+  <section class="p">
+    <h3>Neutrals and reserved colours</h3>
+    <div class="sw">
+      <div><i style="background:var(--bg)"></i><b>bg</b><code>page</code></div>
+      <div><i style="background:var(--surface)"></i><b>surface</b><code>panel</code></div>
+      <div><i style="background:var(--surface-2)"></i><b>surface-2</b><code>rail</code></div>
+      <div><i style="background:var(--surface-3)"></i><b>surface-3</b><code>hover</code></div>
+      <div><i style="background:var(--ink)"></i><b>ink</b><code>text, action</code></div>
+      <div><i style="background:var(--ink-2)"></i><b>ink-2</b><code>secondary</code></div>
+      <div><i style="background:var(--muted)"></i><b>muted</b><code>meta</code></div>
+      <div><i style="background:var(--path)"></i><b>path</b><code>incident only</code></div>
+    </div>
+    <h3 style="margin-top:12px">Chart categorical 1-6 (dataviz)</h3>
+    <div class="sw" style="grid-template-columns:repeat(6,1fr)">
+      <div><i style="background:var(--chart-1)"></i></div><div><i style="background:var(--chart-2)"></i></div><div><i style="background:var(--chart-3)"></i></div>
+      <div><i style="background:var(--chart-4)"></i></div><div><i style="background:var(--chart-5)"></i></div><div><i style="background:var(--chart-6)"></i></div>
+    </div>
+  </section>
+
+  <section class="p">
+    <h3>Severity (validated)</h3>
+    <div class="chips" id="sev"></div>
+    <svg viewBox="0 0 300 70" width="100%" height="70" role="img" aria-label="Findings by severity: critical 12, high 31, medium 54, low 40">
+      <g font-size="12" fill="var(--ink-2)" font-family="var(--font-sans)">
+        <rect x="0" y="4" width="54" height="12" rx="2" fill="var(--sev-critical)"/><text x="60" y="14">Critical 12</text>
+        <rect x="0" y="20" width="96" height="12" rx="2" fill="var(--sev-high)"/><text x="102" y="30">High 31</text>
+        <rect x="0" y="36" width="170" height="12" rx="2" fill="var(--sev-medium)"/><text x="176" y="46">Medium 54</text>
+        <rect x="0" y="52" width="126" height="12" rx="2" fill="var(--sev-low)"/><text x="132" y="62">Low 40</text>
+      </g>
+    </svg>
+    <p class="src">Severity always pairs a shape icon with its word.</p>
+  </section>
+
+  <section>
+    <div class="kpi">
+      <div class="p"><div class="t">Pass rate</div><div class="v">86<small style="font-size:var(--fs-4)"> %</small></div><div class="d"><b>+4</b> vs last week</div></div>
+      <div class="p"><div class="t">Failing checks</div><div class="v">143</div><div class="d">in acme-prod</div></div>
+    </div>
+    <div class="p" style="margin-top:var(--grid-gap)">
+      <h3>Buttons and focus</h3>
+      <div class="btns"><button class="b1">Run the demo</button><button class="b2">Export view</button><button class="b2 focus">Focused</button></div>
+    </div>
+  </section>
+
+  <section class="p" style="grid-column:span 2">
+    <h3>Table (compact density, 36px rows)</h3>
+    <table>
+      <thead><tr><th>Severity</th><th>Check</th><th>Namespace</th><th>Resource</th></tr></thead>
+      <tbody id="tb"></tbody>
+    </table>
+  </section>
+
+  <section class="p" style="grid-column:1/-1">
+    <h3>Signature: the rampart. Module health as one wall, one merlon per module. Height is the module's health score; colour is its worst open severity.</h3>
+    <div class="wall" id="wall"></div>
+    <div class="legend"><span><i style="background:var(--sev-critical)"></i>Critical open</span><span><i style="background:var(--sev-high)"></i>High</span><span><i style="background:var(--sev-medium)"></i>Medium</span><span><i style="background:var(--sev-low)"></i>Low</span><span style="color:var(--muted)">Values here are placeholders.</span></div>
+  </section>
+</div>
+<script>
+const ic = {
+  c:'<svg viewBox="0 0 12 12"><path fill="currentColor" d="M6 0l6 6-6 6-6-6z"/></svg>',
+  h:'<svg viewBox="0 0 12 12"><path fill="currentColor" d="M6 .5L11.5 11H.5z"/></svg>',
+  m:'<svg viewBox="0 0 12 12"><rect fill="currentColor" x="1" y="1" width="10" height="10" rx="1"/></svg>',
+  l:'<svg viewBox="0 0 12 12"><circle fill="currentColor" cx="6" cy="6" r="5"/></svg>',
+  i:'<svg viewBox="0 0 12 12"><circle fill="none" stroke="currentColor" stroke-width="2" cx="6" cy="6" r="4.5"/></svg>'};
+const names={c:"Critical",h:"High",m:"Medium",l:"Low",i:"Info"};
+document.getElementById("sev").innerHTML=Object.keys(names).map(k=>`<span class="sev ${k}">${ic[k]}${names[k]}</span>`).join("");
+const rows=[["c","Bucket allows public read","-","<span class='path'>acme-prod-invoices</span>"],["h","Container runs as privileged","payments","deploy/payments-api"],["m","Service account token automounted","checkout","deploy/checkout-web"],["l","Image pull policy is not Always","platform","deploy/ledger-worker"]];
+document.getElementById("tb").innerHTML=rows.map(r=>`<tr><td><span class="sev ${r[0]}">${ic[r[0]]}${names[r[0]]}</span></td><td>${r[1]}</td><td class="mono">${r[2]}</td><td class="mono">${r[3]}</td></tr>`).join("");
+const groups=[5]; let seed=7; const rnd=()=>((seed=seed*16807%2147483647)/2147483647);
+document.getElementById("wall").innerHTML=groups.map(n=>`<div class="bastion">${Array.from({length:n},()=>{const h=24+Math.round(rnd()*44),r=['critical','high','high','medium','medium','low'][Math.floor(rnd()*6)];return `<i style="height:${h}px;background:var(--sev-${r})"></i>`}).join("")}</div>`).join("");
+</script>
+</body>
+</html>

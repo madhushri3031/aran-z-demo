@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Aran_Z logo sizes</title>
+<script type="module" src="./fonts.js"></script>
+<style>
+ body{margin:0;font-family:var(--font-sans);font-size:13px}
+ .band{display:flex;gap:40px;align-items:flex-end;padding:24px 28px}
+ .light{background:#fdfcfa;color:#1c1b18}.dark{background:#181917;color:#ecebe5}
+ .cell{display:flex;flex-direction:column;align-items:center;gap:8px}
+ .zoom{image-rendering:pixelated}
+ h2{font-size:13px;font-weight:600;margin:0;padding:12px 28px 0}
+ .tab{display:flex;align-items:center;gap:6px;padding:6px 10px;border-radius:6px 6px 0 0}
+ .light .tab{background:#e6e3db}.dark .tab{background:#2a2b27}
+ .us{display:inline-block;width:.55em;height:.11em;background:currentColor;margin:0 .04em;transform:translateY(.02em)}
+ .lock{display:inline-flex;align-items:baseline;gap:.32em;font-weight:650;letter-spacing:-.02em}
+ .lock svg{width:1.3em;height:.9em;overflow:visible}
+</style></head><body>
+<script>
+ const fav = (mode) => `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"><path fill="${mode==='dark'?'#ecebe5':'#1c1b18'}" d="M1 3h3v3h3V3h2v3h3V3h3v10H1z"/></svg>`;
+ const mark = '<svg viewBox="3 7 26 18" aria-hidden="true"><path fill="currentColor" d="M3 7h6v6h4.5V7h5v6H23V7h6v18H3z"/></svg>';
+ for (const mode of ["light","dark"]) {
+   const url = "data:image/svg+xml," + encodeURIComponent(fav(mode));
+   const sizes = [16,32,64].map(s => `<div class="cell"><img src="${url}" width="${s}" height="${s}" alt=""><span>${s} px</span></div>`).join("");
+   const zooms = [16,32].map(s => `<div class="cell"><canvas class="zoom" data-s="${s}" data-mode="${mode}" width="${s}" height="${s}" style="width:${s*(s===16?8:4)}px;height:${s*(s===16?8:4)}px"></canvas><span>${s} px, rasterised, ${s===16?8:4}x zoom</span></div>`).join("");
+   document.body.insertAdjacentHTML("beforeend", `<section class="${mode}"><h2>Favicon, ${mode} (actual size)</h2><div class="band">${sizes}<div class="tab"><img src="${url}" width="16" height="16" alt="">Command Center · Aran_Z demo</div></div>
+     <h2>Favicon pixels</h2><div class="band">${zooms}</div>
+     <h2>Top-bar lockup at 18, 28 and 44 px type</h2><div class="band">${[18,28,44].map(s=>`<span class="lock" style="font-size:${s}px">${mark}<span>Aran<span class="us"></span>Z</span></span>`).join("")}</div></section>`);
+ }
+ document.querySelectorAll("canvas.zoom").forEach(c => { const img = new Image(); img.onload = () => c.getContext("2d").drawImage(img,0,0,+c.dataset.s,+c.dataset.s); img.src = "data:image/svg+xml," + encodeURIComponent(fav(c.dataset.mode)); });
+</script>
+</body></html>

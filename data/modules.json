@@ -1,0 +1,364 @@
+{
+ "modules": [
+  {
+   "id": "cspm",
+   "short": "CSPM",
+   "name": "Cloud Security – CSPM",
+   "purpose": "Finds and prioritises cloud misconfigurations, policy violations and compliance gaps.",
+   "capabilities": [
+    {
+     "seq": 1,
+     "name": "Multi-Cloud Security Posture Management"
+    },
+    {
+     "seq": 2,
+     "name": "Cloud Asset Discovery"
+    },
+    {
+     "seq": 3,
+     "name": "Cloud Asset Inventory"
+    },
+    {
+     "seq": 4,
+     "name": "Cloud Misconfiguration Detection"
+    },
+    {
+     "seq": 5,
+     "name": "Cloud Configuration Drift Detection"
+    },
+    {
+     "seq": 6,
+     "name": "Cloud Security Benchmarking"
+    },
+    {
+     "seq": 7,
+     "name": "Cloud Security Policy Enforcement"
+    },
+    {
+     "seq": 8,
+     "name": "Cloud Infrastructure Vulnerability Assessment"
+    },
+    {
+     "seq": 9,
+     "name": "Cloud Resource Exposure Detection"
+    },
+    {
+     "seq": 10,
+     "name": "Cloud Storage Security"
+    },
+    {
+     "seq": 11,
+     "name": "Cloud Database Security"
+    },
+    {
+     "seq": 12,
+     "name": "Cloud Network Configuration Security"
+    },
+    {
+     "seq": 13,
+     "name": "Cloud Encryption Posture"
+    },
+    {
+     "seq": 14,
+     "name": "Cloud Security Remediation"
+    },
+    {
+     "seq": 15,
+     "name": "Cloud Compliance Monitoring"
+    },
+    {
+     "seq": 16,
+     "name": "Cloud Security Risk Scoring"
+    }
+   ]
+  },
+  {
+   "id": "cwpp",
+   "short": "CWPP",
+   "name": "Workload Security – CWPP",
+   "purpose": "Protects cloud workloads such as virtual machines, containers and serverless workloads.",
+   "capabilities": [
+    {
+     "seq": 1,
+     "name": "Container Security"
+    },
+    {
+     "seq": 2,
+     "name": "Virtual Machine Security"
+    },
+    {
+     "seq": 3,
+     "name": "Serverless Workload Security"
+    },
+    {
+     "seq": 4,
+     "name": "Runtime Threat Protection"
+    },
+    {
+     "seq": 5,
+     "name": "Runtime Behaviour Monitoring"
+    },
+    {
+     "seq": 6,
+     "name": "Malware Detection"
+    },
+    {
+     "seq": 7,
+     "name": "Zero-Day Attack Protection"
+    },
+    {
+     "seq": 8,
+     "name": "Kernel-Level Security"
+    },
+    {
+     "seq": 9,
+     "name": "Process Execution Monitoring"
+    },
+    {
+     "seq": 10,
+     "name": "File Integrity Monitoring"
+    },
+    {
+     "seq": 11,
+     "name": "System Call Monitoring"
+    },
+    {
+     "seq": 12,
+     "name": "Runtime Vulnerability Management"
+    },
+    {
+     "seq": 13,
+     "name": "Workload Isolation"
+    },
+    {
+     "seq": 14,
+     "name": "Workload Microsegmentation"
+    },
+    {
+     "seq": 15,
+     "name": "Workload Security Policy Enforcement"
+    },
+    {
+     "seq": 16,
+     "name": "Workload Forensics"
+    }
+   ]
+  },
+  {
+   "id": "ciem",
+   "short": "CIEM",
+   "name": "Cloud Infrastructure Entitlement Management – CIEM",
+   "purpose": "Cloud permissions and entitlement risk management.",
+   "capabilities": [
+    {
+     "seq": 1,
+     "name": "Multi-Cloud Identity Inventory"
+    },
+    {
+     "seq": 2,
+     "name": "Cloud Principal Discovery"
+    },
+    {
+     "seq": 3,
+     "name": "Role and Policy Analysis"
+    },
+    {
+     "seq": 4,
+     "name": "Effective Permission Calculation"
+    },
+    {
+     "seq": 5,
+     "name": "Over-Privileged Identity Detection"
+    },
+    {
+     "seq": 6,
+     "name": "Unused Permission Detection"
+    },
+    {
+     "seq": 7,
+     "name": "Dormant Credential Detection"
+    },
+    {
+     "seq": 8,
+     "name": "Cross-Account Trust Analysis"
+    },
+    {
+     "seq": 9,
+     "name": "Cross-Cloud Access Path Mapping"
+    },
+    {
+     "seq": 10,
+     "name": "Federated Identity Analysis"
+    },
+    {
+     "seq": 11,
+     "name": "Workload Identity Governance"
+    },
+    {
+     "seq": 12,
+     "name": "Service Principal Governance"
+    },
+    {
+     "seq": 13,
+     "name": "Permission Right-Sizing"
+    },
+    {
+     "seq": 14,
+     "name": "Least-Privilege Recommendation"
+    },
+    {
+     "seq": 15,
+     "name": "Entitlement Change Monitoring"
+    },
+    {
+     "seq": 16,
+     "name": "Access Review and Certification"
+    },
+    {
+     "seq": 17,
+     "name": "Identity Attack Path Prioritization"
+    },
+    {
+     "seq": 18,
+     "name": "Emergency Access Governance"
+    }
+   ]
+  },
+  {
+   "id": "kspm",
+   "short": "KSPM",
+   "name": "Kubernetes Security – KSPM",
+   "purpose": "Checks Kubernetes clusters and workloads against security benchmarks and finds risky settings such as privileged pods, open network access and exposed secrets.",
+   "capabilities": [
+    {
+     "seq": 1,
+     "name": "Kubernetes Cluster Discovery"
+    },
+    {
+     "seq": 2,
+     "name": "Kubernetes Security Posture Assessment"
+    },
+    {
+     "seq": 3,
+     "name": "Kubernetes Misconfiguration Detection"
+    },
+    {
+     "seq": 4,
+     "name": "CIS Kubernetes Benchmark"
+    },
+    {
+     "seq": 5,
+     "name": "Kubernetes RBAC Security"
+    },
+    {
+     "seq": 6,
+     "name": "Kubernetes Identity Management"
+    },
+    {
+     "seq": 7,
+     "name": "Kubernetes Network Security"
+    },
+    {
+     "seq": 8,
+     "name": "Pod Security Monitoring"
+    },
+    {
+     "seq": 9,
+     "name": "Container Runtime Protection"
+    },
+    {
+     "seq": 10,
+     "name": "Kubernetes Admission Controller"
+    },
+    {
+     "seq": 11,
+     "name": "Kubernetes Secrets Security"
+    },
+    {
+     "seq": 12,
+     "name": "Kubernetes API Server Security"
+    },
+    {
+     "seq": 13,
+     "name": "Kubernetes Control Plane Security"
+    },
+    {
+     "seq": 14,
+     "name": "Kubernetes Compliance Management"
+    },
+    {
+     "seq": 15,
+     "name": "Kubernetes Threat Detection"
+    },
+    {
+     "seq": 16,
+     "name": "Kubernetes Drift Detection"
+    },
+    {
+     "seq": 17,
+     "name": "Multi-Cluster Security Governance"
+    }
+   ]
+  },
+  {
+   "id": "aspm",
+   "short": "ASPM",
+   "name": "Application Security – ASPM",
+   "purpose": "Correlates application security findings, ownership, context and remediation.",
+   "capabilities": [
+    {
+     "seq": 1,
+     "name": "SAST"
+    },
+    {
+     "seq": 2,
+     "name": "DAST"
+    },
+    {
+     "seq": 3,
+     "name": "IAST"
+    },
+    {
+     "seq": 4,
+     "name": "SCA"
+    },
+    {
+     "seq": 5,
+     "name": "Infrastructure-as-Code Scanning"
+    },
+    {
+     "seq": 6,
+     "name": "Source Code Security Analysis"
+    },
+    {
+     "seq": 7,
+     "name": "Application Vulnerability Management"
+    },
+    {
+     "seq": 8,
+     "name": "Application Attack Surface Discovery"
+    },
+    {
+     "seq": 9,
+     "name": "Application Dependency Analysis"
+    },
+    {
+     "seq": 10,
+     "name": "Application Risk Prioritization"
+    },
+    {
+     "seq": 11,
+     "name": "Application Security Remediation"
+    },
+    {
+     "seq": 12,
+     "name": "Application Runtime Security"
+    },
+    {
+     "seq": 13,
+     "name": "Application Security Compliance"
+    }
+   ]
+  }
+ ]
+}
