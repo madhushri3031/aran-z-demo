@@ -52,9 +52,6 @@ browser from a fixed seed.
   the idea of a fort or rampart. It imitates no existing logo.
 - Footer line (config flag, default on): "Aran_Z prototype".
 
-## Evidence on Hand
-
-None. There are no customers, testimonials, benchmarks or prices, and none may be invented.
 
 ## Product Principles
 
